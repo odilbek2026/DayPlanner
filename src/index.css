@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Scrollbar yashirish */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* iOS safe area */
+.safe-top { padding-top: env(safe-area-inset-top); }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
+
+/* Smooth tap highlight off mobile */
+* { -webkit-tap-highlight-color: transparent; }
